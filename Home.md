@@ -98,6 +98,6 @@ Want to play with it locally?
 
 ```bash
 git clone https://github.com/TENETx0/Encodery.git
-cd CyberCrypt
+cd "Directory"
 open index.html   # or just drag into your browser
 

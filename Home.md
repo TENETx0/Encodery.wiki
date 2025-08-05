@@ -1,6 +1,6 @@
-# 🛡️ CyberCrypt – Hacker Encryption Tool
+# 🛡️ Encodery – Hacker Encryption Tool
 
-![CyberCrypt Banner](https://img.shields.io/badge/Encryption-Tool-%2339ff14?style=for-the-badge&logo=HackTheBox&logoColor=white)
+![Encodery Banner](https://img.shields.io/badge/Encryption-Tool-%2339ff14?style=for-the-badge&logo=HackTheBox&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
@@ -11,7 +11,7 @@
 
 ## 🧠 About
 
-**CyberCrypt** is a visually immersive and highly functional encryption & decryption web application designed by **Monish Kanna S P**. With its matrix-inspired UI, this tool brings together over a dozen cryptographic algorithms — from timeless ciphers to quirky encoding tricks — making it a perfect playground for learners, cybersecurity professionals, CTF competitors, and cryptography enthusiasts.
+**Encodery** is a visually immersive and highly functional encryption & decryption web application designed by **Monish Kanna S P**. With its matrix-inspired UI, this tool brings together over a dozen cryptographic algorithms from timeless ciphers to quirky encoding tricks making it a perfect playground for learners, cybersecurity professionals, CTF competitors, and cryptography enthusiasts.
 
 ---
 
@@ -97,7 +97,7 @@ This project is licensed under the **MIT License** — you're free to use, modif
 Want to play with it locally?
 
 ```bash
-git clone https://github.com/TENETx0/CyberCrypt.git
+git clone https://github.com/TENETx0/Encodery.git
 cd CyberCrypt
-open Crypto.html   # or just drag into your browser
+open index.html   # or just drag into your browser
 
